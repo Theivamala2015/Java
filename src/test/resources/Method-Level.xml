@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Method Test Suite" parallel="methods" thread-count="2">
+    <test name="Method Level" verbose="2">
+        <parameter name="school" value="Amethyst International"/>
+        <parameter name="place" value="Thalambur,Chennai"/>
+        <classes>
+       <class name="org.HelloTestNGTest"></class>
+        </classes>
+    </test>
+</suite>

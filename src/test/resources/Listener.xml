@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SuiteLevel">
+    <listeners>
+        <listener class-name="org.MyListener">
+        </listener>
+    </listeners>
+    <test name="Use Listener">
+        <classes>
+            <class name="org.Listener">
+            </class>
+        </classes>
+    </test>
+        </suite>
