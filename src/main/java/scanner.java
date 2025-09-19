@@ -29,6 +29,7 @@ public class scanner {
         System.out.println("Thank you "+Name+" for sharing your information");
         System.out.println("Bye "+Name);
         System.out.println("Good to share your details");
+        System.out.println("Take care "+Name);
         byecommand =scanner.nextLine();
 
 
